@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".quizB2">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="0"
+        android:background="#536DFE">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Level B2"
+
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:textSize="9pt"
+            android:layout_marginLeft="122pt"
+            android:id="@+id/ti"
+            android:padding="10dp">
+
+        </TextView>
+<TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="The quiz contain 10 questions."
+    android:layout_centerHorizontal="true"
+    android:textColor="@color/white"
+    android:textSize="8pt"
+    android:layout_below="@id/ti"
+    android:textStyle="bold"
+    android:padding="10dp"
+    android:id="@+id/t">
+
+</TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Each question is worth one point."
+            android:textColor="@color/white"
+            android:layout_centerHorizontal="true"
+            android:textStyle="bold"
+            android:textSize="8pt"
+            android:layout_below="@id/t"
+            android:padding="10dp"></TextView>
+    </RelativeLayout>
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:background="#0D0D0E">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1 :"
+            android:textColor="@color/white"
+            android:textSize="7pt"
+            android:padding="10dp"
+            android:id="@+id/number4">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="9/3*3"
+            android:textColor="@color/white"
+            android:textSize="7pt"
+            android:layout_toRightOf="@id/number4"
+            android:padding="10dp"
+            android:id="@+id/question4">
+
+        </TextView>
+        <RadioGroup
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/group4"
+            android:layout_below="@id/question4">
+            <RadioButton
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="12"
+                android:textColor="@color/white"
+                android:textSize="9pt"
+                android:padding="10dp"
+                android:id="@+id/btn1">
+
+            </RadioButton>
+            <RadioButton
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="12"
+                android:textColor="@color/white"
+                android:textSize="9pt"
+                android:padding="10dp"
+                android:id="@+id/btn2">
+
+            </RadioButton>
+            <RadioButton
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="9"
+                android:textColor="@color/white"
+                android:textSize="9pt"
+                android:padding="10dp"
+                android:id="@+id/btn3">
+
+            </RadioButton>
+            <RadioButton
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="6"
+                android:textColor="@color/white"
+                android:textSize="9pt"
+                android:padding="10dp"
+                android:id="@+id/btn4">
+
+            </RadioButton>
+        </RadioGroup>
+
+    </RelativeLayout>
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:background="#0E0E0E">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Point :"
+            android:textSize="10pt"
+            android:textColor="@color/white"
+            android:id="@+id/point4">
+
+        </TextView>
+        <Button
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+         android:layout_centerHorizontal="true"
+            android:text="Submit"
+            android:textSize="10pt"
+            android:backgroundTint="#536DFE"
+            android:id="@+id/submit4">
+
+        </Button>
+    </RelativeLayout>
+
+</LinearLayout>

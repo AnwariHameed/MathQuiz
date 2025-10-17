@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:id="@+id/left">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Total Question :"
+            android:textStyle="bold"
+            android:textSize="10pt"
+            android:padding="10dp"
+            >
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Question Wrong :"
+            android:textStyle="bold"
+            android:textSize="10pt"
+            android:padding="10dp"
+            >
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Question Right:"
+            android:textStyle="bold"
+            android:textSize="10pt"
+            android:padding="10dp"
+            >
+
+        </TextView>
+        <TextView
+            android:textStyle="bold"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Total Point :"
+            android:textSize="10pt"
+            android:padding="10dp"
+            >
+
+        </TextView>
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:id="@+id/right"
+        android:layout_toRightOf="@id/left">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=" 00 :"
+            android:id="@+id/report_total_question4"
+            android:textStyle="bold"
+            android:textSize="10pt"
+            android:padding="10dp"
+            >
+
+        </TextView>
+        <TextView
+            android:id="@+id/report_question_wrong4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=" 00:"
+            android:textStyle="bold"
+            android:textSize="10pt"
+            android:padding="10dp"
+            >
+
+        </TextView>
+        <TextView
+            android:id="@+id/report_question_right4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="00:"
+            android:textStyle="bold"
+            android:textSize="10pt"
+            android:padding="10dp"
+            >
+
+        </TextView>
+        <TextView
+            android:textStyle="bold"
+            android:id="@+id/report_total_point4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=" 00:"
+            android:textSize="10pt"
+            android:padding="10dp"
+            >
+
+        </TextView>
+
+
+    </LinearLayout>
+
+</RelativeLayout>

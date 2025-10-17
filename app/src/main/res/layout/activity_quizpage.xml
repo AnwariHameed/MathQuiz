@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:background="@drawable/two"
+    android:orientation="vertical"
+    android:layout_height="match_parent"
+    tools:context=".quizpage">
+    <Button
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="50dp"
+        android:text="Level A1"
+        android:drawableLeft="@drawable/book"
+        android:textSize="10pt"
+        android:backgroundTint="#151515"
+        android:id="@+id/levelA1">
+
+    </Button>
+    <Button
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="10dp"
+        android:text="Level A2"
+        android:drawableLeft="@drawable/book"
+        android:textSize="10pt"
+
+        android:backgroundTint="#131313"
+        android:id="@+id/levelA2">
+
+    </Button>
+    <Button
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="10dp"
+        android:text="Level B1"
+        android:drawableLeft="@drawable/book"
+        android:textSize="10pt"
+        android:backgroundTint="#0E0E0E"
+        android:id="@+id/levelB1">
+
+    </Button>
+    <Button
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="10dp"
+        android:text="Level B2"
+        android:drawableLeft="@drawable/book"
+        android:textSize="10pt"
+        android:backgroundTint="#121111"
+        android:id="@+id/levelB2">
+
+    </Button>
+
+</LinearLayout>
